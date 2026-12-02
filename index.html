@@ -715,108 +715,108 @@
        ========================================================== */
     const BLOQUEAR_POR_FECHA_REAL = true; // Pon "false" para probar todos los días libremente
     const MES_CALENDARIO = 11; // 11 = Diciembre en JavaScript
-
     const sorpresas = [
-      { dia: 1,  titulo: "Arranca diciembre a ritmo caracol",
-        texto: "Primer día de diciembre y empezamos a sumar kilómetros sin prisas.\n\nReto del día: calienta 10 minutos con movilidad dinámica antes de salir y comparte tu foto de zapatillas o de salida en el club.",
-        imagen: "foto1.JPEG" },
+  { dia: 1,  titulo: "Día 1 — 1,5k (11’)",
+    texto: "Objetivo del día: 1,5k (11’)\n\nPrimer día de diciembre y empezamos a sumar kilómetros sin prisas.\n\nCalienta 10 minutos con movilidad dinámica antes de salir y comparte tu foto de zapatillas o de salida en el club.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 2,  titulo: "Rodaje suave y charla",
-        texto: "Hoy manda el ritmo cómodo: aquel en el que puedes charlar tranquilamente sin ahogarte.\n\nConstruir base aeróbica también es ganar fondo sin forzar.",
-        imagen: "foto1.JPEG" },
+  { dia: 2,  titulo: "Día 2 — 2k (15’)",
+    texto: "Objetivo del día: 2k (15’)\n\nHoy manda el ritmo cómodo: aquel en el que puedes charlar tranquilamente sin ahogarte.\n\nConstruir base aeróbica también es ganar fondo sin forzar.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 3,  titulo: "Cadencia y postura",
-        texto: "Pequeños pasos, tronco erguido y mirada al frente.\n\nHoy fíjate en no aterrizar muy por delante de tu centro de gravedad y en mantener los hombros relajados.",
-        imagen: "foto1.JPEG" },
+  { dia: 3,  titulo: "Día 3 — 15’",
+    texto: "Objetivo del día: 15’\n\nPequeños pasos, tronco erguido y mirada al frente.\n\nHoy fíjate en no aterrizar muy por delante de tu centro de gravedad y en mantener los hombros relajados.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 4,  titulo: "Día de cambios de ritmo",
-        texto: "Rompemos la rutina con progresivos suaves al final del rodaje.\n\nBusca fluidez, no esprintar hasta quemarte: el objetivo es sentir agilidad y control.",
-        imagen: "foto1.JPEG" },
+  { dia: 4,  titulo: "Día 4 — 2’5k",
+    texto: "Objetivo del día: 2’5k\n\nRompemos la rutina con progresivos suaves al final del rodaje.\n\nBusca fluidez, no esprintar hasta quemarte: el objetivo es sentir agilidad y control.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 5,  titulo: "Fuerza para corredores",
-        texto: "Las piernas fuertes no solo se hacen corriendo.\n\nHoy toca dedicar 15 minutos a glúteo, core y gemelos: tu zancada y tus articulaciones lo agradecerán.",
-        imagen: "foto1.JPEG" },
+  { dia: 5,  titulo: "Día 5 — descanso",
+    texto: "Objetivo del día: descanso\n\nLas piernas fuertes no solo se hacen corriendo.\n\nHoy toca recargar pilas o dedicar 15 minutos a glúteo, core y gemelos: tu zancada y tus articulaciones lo agradecerán.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 6,  titulo: "Rodaje festivo en grupo",
-        texto: "Día festivo para disfrutar del recorrido sin mirar el reloj a cada minuto.\n\nLo mejor del club sigue siendo el grupo que se espera y anima al final.",
-        imagen: "foto1.JPEG" },
+  { dia: 6,  titulo: "Día 6 — 3k",
+    texto: "Objetivo del día: 3k\n\nDía festivo para disfrutar del recorrido sin mirar el reloj a cada minuto.\n\nLo mejor del club sigue siendo el grupo que se espera y anima al final.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 7,  titulo: "Hidratación y descanso activo",
-        texto: "Entrenar bien también es reponer líquidos y dormir lo que toca.\n\nSi hoy te toca descanso o paseo suave, disfrútalo sin culpa: el cuerpo asimila cuando recupera.",
-        imagen: "foto1.JPEG" },
+  { dia: 7,  titulo: "Día 7 — andar",
+    texto: "Objetivo del día: andar\n\nEntrenar bien también es reponer líquidos y moverse suave cuando toca.\n\nSi hoy toca caminata tranquila o descanso activo, disfrútalo sin culpa: el cuerpo asimila cuando recupera.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 8,  titulo: "Constancia a lo largo del año",
-        texto: "No hace falta hacer la sesión perfecta cada día; hace falta aparecer.\n\nLa suma de semanas constantes es lo que transforma a un corredor.",
-        imagen: "foto1.JPEG" },
+  { dia: 8,  titulo: "Día 8 — 1,5k",
+    texto: "Objetivo del día: 1,5k\n\nNo hace falta hacer la sesión perfecta cada día; hace falta aparecer.\n\nLa suma de semanas constantes es lo que transforma a un corredor.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 9,  titulo: "Espíritu de equipo",
-        texto: "Hoy recordamos por qué correr acompañado multiplica las ganas.\n\nUn saludo en un cruce o tirar del grupo en un tramo con viento marca la diferencia.",
-        imagen: "foto1.JPEG" },
+  { dia: 9,  titulo: "Día 9 — 2k",
+    texto: "Objetivo del día: 2k\n\nHoy recordamos por qué correr acompañado multiplica las ganas.\n\nUn saludo en un cruce o tirar del grupo en un tramo con viento marca la diferencia.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 10, titulo: "Movilidad y tobillo",
-        texto: "Cinco minutos de movilidad de tobillos y cadera antes de empezar cambian por completo las primeras sensaciones.\n\nHoy no te saltes la previa.",
-        imagen: "foto1.JPEG" },
+  { dia: 10, titulo: "Día 10 — 20’",
+    texto: "Objetivo del día: 20’\n\nCinco minutos de movilidad de tobillos y cadera antes de empezar cambian por completo las primeras sensaciones.\n\nHoy no te saltes la previa.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 11, titulo: "Kilómetros con vistas",
-        texto: "Levanta la vista del GPS de vez en cuando y disfruta por dónde pasas.\n\nCorrer también es desconectar y recorrer la ciudad o el parque con otros ojos.",
-        imagen: "foto1.JPEG" },
+  { dia: 11, titulo: "Día 11 — 2,5k",
+    texto: "Objetivo del día: 2,5k\n\nLevanta la vista del GPS de vez en cuando y disfruta por dónde pasas.\n\nCorrer también es desconectar y recorrer la ciudad o el parque con otros ojos.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 12, titulo: "Ritmos distintos, misma meta",
-        texto: "En el club conviven ritmos muy variados y todos suman igual.\n\nLo importante es que cada persona encuentre su ritmo y sienta que pertenece al grupo.",
-        imagen: "foto1.JPEG" },
+  { dia: 12, titulo: "Día 12 — descanso",
+    texto: "Objetivo del día: descanso\n\nEn el club conviven ritmos muy variados y todos suman igual.\n\nRecuperar bien también forma parte del ritmo para volver con ganas.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 13, titulo: "Sonrisas en la zancada",
-        texto: "Cuando el cansancio aprieta, aflojar la mandíbula y los hombros ayuda más de lo que parece.\n\nHoy buscamos disfrutar del camino, no solo del dato final.",
-        imagen: "foto1.JPEG" },
+  { dia: 13, titulo: "Día 13 — 3,5k",
+    texto: "Objetivo del día: 3,5k\n\nCuando el cansancio aprieta, aflojar la mandíbula y los hombros ayuda más de lo que parece.\n\nHoy buscamos disfrutar del camino, no solo del dato final.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 14, titulo: "Luces de invierno y visibilidad",
-        texto: "En diciembre anochece pronto: ropa visible, luces o reflectantes son básicos en las salidas vespertinas.\n\nSeguridad primero para seguir sumando muchos inviernos más.",
-        imagen: "foto1.JPEG" },
+  { dia: 14, titulo: "Día 14 — andar",
+    texto: "Objetivo del día: andar\n\nEn diciembre anochece pronto: caminar o moverse con ropa visible o reflectantes también suma.\n\nSeguridad primero para seguir sumando muchos inviernos más.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 15, titulo: "Seguir adelante en días grises",
-        texto: "No todos los días salen con piernas ligeras ni con clima ideal.\n\nSalir a rodar suave un día gris construye cabeza de corredor.",
-        imagen: "foto1.JPEG" },
+  { dia: 15, titulo: "Día 15 — 1’5k",
+    texto: "Objetivo del día: 1’5k\n\nNo todos los días salen con piernas ligeras ni con clima ideal.\n\nSalir a rodar suave un día gris construye cabeza de corredor.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 16, titulo: "Ritmo constante y respiración",
-        texto: "Escucha tu respiración: si se acelera demasiado, baja un punto y recupera el control.\n\nSaber regularse es clave en cualquier distancia.",
-        imagen: "foto1.JPEG" },
+  { dia: 16, titulo: "Día 16 — 2k",
+    texto: "Objetivo del día: 2k\n\nEscucha tu respiración: si se acelera demasiado, baja un punto y recupera el control.\n\nSaber regularse es clave en cualquier distancia.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 17, titulo: "Reto exprés del club",
-        texto: "Hoy propone un mini reto en el chat del grupo: ¿quién se anima a completar 20 minutos de movilidad o un trote suave con foto de grupo?",
-        imagen: "foto1.JPEG" },
+  { dia: 17, titulo: "Día 17 — 25’",
+    texto: "Objetivo del día: 25’\n\nHoy propone un mini reto en el chat del grupo: ¿quién se anima a completar sus 25 minutos y compartir foto de salida?",
+    imagen: "foto1.JPEG" },
 
-      { dia: 18, titulo: "Abrigo por capas",
-        texto: "Al empezar hace frío, pero a los diez minutos entras en calor.\n\nLa regla de vestirse como si hicieran unos grados más suele acertar.",
-        imagen: "foto1.JPEG" },
+  { dia: 18, titulo: "Día 18 — 2’5k",
+    texto: "Objetivo del día: 2’5k\n\nAl empezar hace frío, pero a los diez minutos entras en calor.\n\nLa regla de vestirse como si hicieran unos grados más suele acertar.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 19, titulo: "Escapada o tirada de fin de semana",
-        texto: "El fin de semana invita a sumar un poco más de distancia o cambiar de ruta.\n\nCon calma, avituallamiento si toca y buen cierre.",
-        imagen: "foto1.JPEG" },
+  { dia: 19, titulo: "Día 19 — descanso",
+    texto: "Objetivo del día: descanso\n\nEl fin de semana también pide pausa para recargar energía.\n\nCon calma, buena comida y descanso para llegar a tope.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 20, titulo: "Donde empezó todo",
-        texto: "Cada corredor tiene su primer día, su primera carrera o su primera salida con el club.\n\nMirar atrás sirve para valorar lo avanzado.",
-        imagen: "foto1.JPEG" },
+  { dia: 20, titulo: "Día 20 — 4k",
+    texto: "Objetivo del día: 4k\n\nCada corredor tiene su primer día, su primera carrera o su primera salida con el club.\n\nMirar atrás sirve para valorar lo avanzado.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 21, titulo: "Solsticio de invierno",
-        texto: "Llega el día más corto del año y empiezan a alargarse las tardes poco a poco.\n\nSeguimos firmes con nuestras rutinas de invierno.",
-        imagen: "foto1.png" },
+  { dia: 21, titulo: "Día 21 — andar",
+    texto: "Objetivo del día: andar\n\nLlega el día más corto del año y empiezan a alargarse las tardes poco a poco.\n\nUn paseo activo sienta de maravilla para soltar piernas.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 22, titulo: "Escuchar las señales del cuerpo",
-        texto: "Molestia aguda o fatiga excesiva no se ignoran: ajustar el plan a tiempo evita parones largos.\n\nEntrenar con cabeza es entrenar mejor.",
-        imagen: "foto1.JPEG" },
+  { dia: 22, titulo: "Día 22 — 1’5k",
+    texto: "Objetivo del día: 1’5k\n\nMolestia aguda o fatiga excesiva no se ignoran: ajustar el plan a tiempo evita parones largos.\n\nEntrenar con cabeza es entrenar mejor.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 23, titulo: "Últimos kilómetros antes de fiestas",
-        texto: "Recta final previa a los días festivos.\n\nUna sesión ligera o un trote para soltar piernas deja todo listo para disfrutar.",
-        imagen: "foto1.JPEG" },
+  { dia: 23, titulo: "Día 23 — 2’5k",
+    texto: "Objetivo del día: 2’5k\n\nRecta final previa a los días festivos.\n\nUna sesión ligera o un trote cómodo deja todo listo para disfrutar.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 24, titulo: "Víspera navideña del club",
-        texto: "Llegamos a la casilla 24.\n\nGracias a cada persona que forma parte de Ni fast, ni furious, suma ambiente y hace que salir a correr sea mucho más que hacer deporte.",
-        imagen: "foto1.png" },
+  { dia: 24, titulo: "Día 24 — 35’",
+    texto: "Objetivo del día: 35’\n\nLlegamos a la casilla 24 con 35 minutos para cerrar el adviento.\n\nGracias a cada persona que forma parte de Ni fast, ni furious, suma ambiente y hace que salir a correr sea mucho más que hacer deporte.",
+    imagen: "foto1.JPEG" },
 
-      { dia: 25, titulo: "¡Feliz Navidad, slow runners!",
-        texto: "Día 25: ¡felices fiestas a todo el club!\n\nDisfrutad del descanso, de la familia y de los buenos momentos; nos vemos muy pronto en la próxima salida.",
-        imagen: "foto1.jpg" }
-    ];
+  { dia: 25, titulo: "Día 25 — ¡Feliz Navidad!",
+    texto: "¡Feliz Navidad!\n\nDía 25: ¡felices fiestas a todo el club!\n\nDisfrutad del descanso, de la familia y de los buenos momentos; nos vemos muy pronto en la próxima salida.",
+    imagen: "foto1.JPEG" }
+];
+
 
     /* ==========================================================
        2. ESTRUCTURA DE FILAS DEL ÁRBOL
