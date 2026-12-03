@@ -665,15 +665,27 @@
       align-items: center;
       min-height: 100vh;
     }
-
-    /* Cambia el fondo en pantallas de móvil */
+        /* Fondo adaptado a móvil sin desajustes ni tirones al hacer scroll */
     @media (max-width: 768px) {
       body {
+        position: relative;
+        background-image: none;
+        background-color: var(--claro);
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
         background-image: url("fondo-movil.jpg");
-        background-attachment: scroll;
+        background-size: cover;
+        background-position: center top;
+        background-repeat: no-repeat;
+        opacity: 0.35; /* Ajusta entre 0.2 y 0.5 según cuánto quieras que se note el dibujo */
+        pointer-events: none;
+        z-index: -2;
       }
     }
-
 
   </style>
 </head>
