@@ -649,26 +649,31 @@
     .boton-cerrar:hover {
       background-color: var(--rosa-fuerte);
     }
-
-    /* Estilos compactos para pantalla móvil */
-    @media (max-width: 520px) {
-      body { padding: 15px 6px 40px; }
-      .estrella-punta { width: 72px; height: 72px; margin-bottom: -18px; }
-      .estrella-punta span { font-size: 1.15rem; }
-      .cuerpo-arbol { padding: 28px 8px 24px; gap: 10px; }
-      .casilla { margin-top: 8px; border-width: 3px !important; }
-      .casilla::before { top: -8px; width: 12px; height: 8px; }
-      .tronco-arbol { width: 65px; height: 60px; margin-top: -32px; }
-      .modal-caja { padding: 22px 16px; max-height: 82vh; }
+       body {
+      font-family: 'Corben', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', serif;
+      background-image: url("fondo.jpg");
+      background-color: var(--claro);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: var(--oscuro);
+      margin: 0;
+      padding: 20px 10px 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
     }
-        @media (max-width: 520px) {
+
+    /* Cambia el fondo en pantallas de móvil */
+    @media (max-width: 768px) {
       body {
-        background: "fondo1.jpeg"
-        background-size: 100% auto;
-        background-position: top center;
+        background-image: url("fondo-movil.jpg");
         background-attachment: scroll;
       }
     }
+
 
   </style>
 </head>
