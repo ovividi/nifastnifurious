@@ -649,27 +649,12 @@
     .boton-cerrar:hover {
       background-color: var(--rosa-fuerte);
     }
-       body {
-      font-family: 'Corben', 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', serif;
-      background-image: url("fondo.jpg");
-      background-color: var(--claro);
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-      background-repeat: no-repeat;
-      color: var(--oscuro);
-      margin: 0;
-      padding: 20px 10px 50px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-height: 100vh;
-    }
-        /* Fondo adaptado a móvil sin desajustes ni tirones al hacer scroll */
+
+    /* Fondo adaptado a móvil sin desajustes ni tirones al hacer scroll */
     @media (max-width: 768px) {
       body {
         position: relative;
-        background-image: url("fondo1.jpg");
+        background-image: none;
         background-color: var(--claro);
       }
 
@@ -681,12 +666,23 @@
         background-size: cover;
         background-position: center top;
         background-repeat: no-repeat;
-        opacity: 0.35; /* Ajusta entre 0.2 y 0.5 según cuánto quieras que se note el dibujo */
+        opacity: 0.35;
         pointer-events: none;
         z-index: -2;
       }
     }
 
+    /* Proporciones del árbol y casillas en pantallas estrechas */
+    @media (max-width: 520px) {
+      body { padding: 15px 6px 40px; }
+      .estrella-punta { width: 72px; height: 72px; margin-bottom: -18px; }
+      .estrella-punta span { font-size: 1.15rem; }
+      .cuerpo-arbol { padding: 28px 8px 24px; gap: 10px; }
+      .casilla { margin-top: 8px; border-width: 3px !important; }
+      .casilla::before { top: -8px; width: 12px; height: 8px; }
+      .tronco-arbol { width: 65px; height: 60px; margin-top: -32px; }
+      .modal-caja { padding: 22px 16px; max-height: 82vh; }
+    }
   </style>
 </head>
 <body>
@@ -740,7 +736,7 @@
        ========================================================== */
     const BLOQUEAR_POR_FECHA_REAL = true; // Pon "false" para probar todos los días libremente
     const MES_CALENDARIO = 11; // 11 = Diciembre en JavaScript
-    
+
     const sorpresas = [
       { dia: 1,  titulo: "Arranca diciembre a ritmo caracol",
         texto: "Primer día de diciembre y empezamos a sumar kilómetros sin prisas.\n\nReto del día: calienta 10 minutos con movilidad dinámica antes de salir y comparte tu foto de zapatillas o de salida en el club.",
@@ -842,7 +838,6 @@
         texto: "Día 25: ¡felices fiestas a todo el club!\n\nDisfrutad del descanso, de la familia y de los buenos momentos; nos vemos muy pronto en la próxima salida.",
         imagen: "foto1.JPEG" }
     ];
-    
 
     /* ==========================================================
        2. ESTRUCTURA DE FILAS DEL ÁRBOL
